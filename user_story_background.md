@@ -1,0 +1,1 @@
+This chat service is developed for a team of 10 professionals, all of which have a computer and an internet connection at their disposal. All the team members prefer to use the service with Google Chrome.
